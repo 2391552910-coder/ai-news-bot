@@ -1,0 +1,17 @@
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.env
+ai_news.db
+*.log
+.DS_Store
+.venv/
+venv/

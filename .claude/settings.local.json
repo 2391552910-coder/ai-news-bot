@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv venv)",
+      "Bash(venv/Scripts/pip install:*)",
+      "Bash(venv/Scripts/python run.py)",
+      "Bash(PYTHONUTF8=1 venv/Scripts/python run.py)",
+      "Bash(venv/Scripts/python -c ':*)",
+      "WebFetch(domain:aihot.virxact.com)"
+    ]
+  }
+}
